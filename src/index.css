@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+  }
+
+  p {
+    line-height: 1.5;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  strong {
+    font-size: x-large;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+  }
+
+  li {
+    font-size: large
+  }
+}
+
+@layer utilities {
+  .bg-grid-pattern {
+    background-image:
+      linear-gradient(to right, rgba(0, 0, 0, 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  .text-charcoal-900 {
+    color: #1f1f1f;
+  }
+
+  .text-charcoal-800 {
+    color: #2d2d2d;
+  }
+
+  .text-charcoal-700 {
+    color: #3d3d3d;
+  }
+
+  .text-charcoal-600 {
+    color: #545454;
+  }
+
+  .text-charcoal-400 {
+    color: #858585;
+  }
+
+  .bg-charcoal-900 {
+    background-color: #1f1f1f;
+  }
+
+  .bg-charcoal-800 {
+    background-color: #2d2d2d;
+  }
+
+  .hover\:bg-charcoal-800:hover {
+    background-color: #2d2d2d;
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slide-in-right {
+    from {
+      opacity: 0;
+      transform: translateX(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.5s ease-out forwards;
+  }
+
+  .animate-fade-in-up {
+    animation: fade-in-up 0.7s ease-out forwards;
+  }
+
+  .animate-slide-in-right {
+    animation: slide-in-right 0.5s ease-out forwards;
+  }
+}
+
+@layer utilities {
+  @keyframes bounce-slow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+
+  .animate-bounce-slow {
+    animation: bounce-slow 6s ease-in-out infinite;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* hero image subtle zoom and color */
+.hero-image {
+  transform-origin: center;
+  transform: scale(1.03);
+  filter: saturate(0.95) contrast(1.02);
+  transition: transform 18s linear, filter 6s linear;
+  will-change: transform;
+}
+.hero-section:hover .hero-image {
+  transform: scale(1.06);
+}
+
+/* floating note fallback animation (framer-motion handles motion but keep CSS fallback) */
+@keyframes float-note {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0.95; }
+  50% { transform: translateY(-22px) rotate(6deg); opacity: 1; }
+  100% { transform: translateY(0) rotate(0deg); opacity: 0.95; }
+}
+.floating-note { animation: float-note 7s ease-in-out infinite; }
+
+/* glass card */
+.glass-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.72), rgba(255,255,255,0.6));
+  backdrop-filter: blur(8px) saturate(120%);
+  -webkit-backdrop-filter: blur(8px) saturate(120%);
+}
+
+/* intersection observer reveal */
+.animate-fade-in-up {
+  opacity: 1 !important;
+  transform: translateY(0) scale(1) !important;
+  transition: opacity 0.7s cubic-bezier(.2,.9,.2,1), transform 0.7s cubic-bezier(.2,.9,.2,1);
+}
+.observe-animation {
+  opacity: 0;
+  transform: translateY(18px) scale(0.995);
+}
+
+/* small utility for text color if you don't have 'text-charcoal-900' defined */
+.text-charcoal-900 { color: #1f2937; }
+.text-charcoal-700 { color: #374151; }
+
+h2 strong {
+  color: #fac115;
+  font-size: xx-large;
+}
+
+.about-image-card img {
+  transition: transform 0.7s cubic-bezier(.2,.9,.2,1), filter 0.4s ease;
+}
+.about-image-card img:hover {
+  transform: scale(1.05) rotate(-0.4deg);
+  filter: saturate(1.03) contrast(1.02);
+}
+
+/* keep intersection reveal */
+.observe-animation { opacity: 0; transform: translateY(18px) scale(.995); }
+.animate-fade-in-up { opacity: 1 !important; transform: translateY(0) scale(1) !important; transition: opacity .7s, transform .7s; }
+
+
+
+/* image spotlight hover and depth */
+.relative img {
+  display: block;
+  transition: transform .7s cubic-bezier(.2,.9,.2,1), filter .45s ease;
+}
+.relative:hover img {
+  transform: scale(1.03) rotate(-0.4deg);
+  filter: saturate(1.03) contrast(1.02);
+}
+
+/* play CTA */
+.relative button span {
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.relative button:hover span {
+  transform: scale(1.06);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+/* stat cards */
+.stat-card {
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* subtle card border glow */
+.bg-white.rounded-3xl {
+  box-shadow: 0 20px 50px rgba(15,23,36,0.08);
+}
+
+/* intersection reveal */
+.observe-animation { opacity: 0; transform: translateY(18px) scale(.995); }
+.animate-fade-in-up { opacity: 1 !important; transform: translateY(0) scale(1) !important; transition: opacity .7s cubic-bezier(.2,.9,.2,1), transform .7s cubic-bezier(.2,.9,.2,1); }
+
+
+
+/* card performance and focus */
+.alumni-card {
+  will-change: transform, box-shadow;
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+.alumni-card:focus-visible {
+  box-shadow: 0 18px 40px rgba(15,23,36,0.12);
+  outline: none;
+}
+
+/* ensure smooth image zoom */
+.alumni-card img {
+  display: block;
+  transition: transform .7s cubic-bezier(.2,.9,.2,1), filter .45s ease;
+}
+
+/* keep intersection reveal behavior consistent */
+.observe-animation { opacity: 0; transform: translateY(18px) scale(.995); }
+.animate-fade-in-up { opacity: 1 !important; transform: translateY(0) scale(1) !important; transition: opacity .7s cubic-bezier(.2,.9,.2,1), transform .7s cubic-bezier(.2,.9,.2,1); }
+
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in {
+  animation: fadeInUp 280ms ease-out both;
+}
+
+/* slightly stronger blur for the decorative blobs on high-DPI screens */
+@media (min-resolution: 2dppx) {
+  .blur-3xl {
+    filter: blur(56px);
+  }
+}
+
+button:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
+}
+
+/* keep focus visible only for keyboard users */
+:focus { outline: none; }
+:focus:not(:focus-visible) { box-shadow: none; }
+
+/* subtle glass-card used in mobile panel */
+.glass-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.88), rgba(255,255,255,0.82));
+  backdrop-filter: blur(8px) saturate(120%);
+  -webkit-backdrop-filter: blur(8px) saturate(120%);
+}
+
+/* muted text token used above */
+.text-muted-700 { color: #6b7280; }
+
+/* small helper for body scroll lock fallback */
+body.menu-open { overflow: hidden; }

@@ -1,0 +1,280 @@
+{
+  "academy": {
+    "name": "IPCMP",
+    "tagline": "Transform your musical passion into professional mastery",
+    "description": "Where aspiring musicians become performing artists through world-class instruction and immersive performance experiences.",
+    "contact": {
+      "phone": "+91 9854215263",
+      "email": "ipcmp@museemusical.in",
+      "address": "73, Anna Salai, near Devi Theatre, Mount Road, Border Thottam, Padupakkam, Triplicane, Chennai, Tamil Nadu 600002",
+      "hours": "Monday - Saturday: 10:00 AM - 8:00 PM, Sunday: 08:00 AM - 08:00 PM",
+      "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d268.1637165876134!2d80.26903516616373!3d13.065978323327327!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52661bcf5b1fcf%3A0xc2368818aea582de!2sMus%C3%A9e%20Musical!5e0!3m2!1sen!2sus!4v1761558356132!5m2!1sen!2sus"
+    },
+    "social": {
+      "facebook": "https://facebook.com/IPCMP",
+      "instagram": "https://instagram.com/ipcmp_musee/",
+      "youtube": "https://youtube.com/@museemusical-school",
+      "twitter": "https://twitter.com/IPCMP"
+    }
+  },
+  "hero": {
+    "headline": "India's Gateway to Global Music Education",
+    "subheadline": "IPCMP is India's first structured Program designed to prepare young musicians for higher professional studies at leading international conservatoires and universities.",
+    "cta": "Explore",
+    "image": "/images/piano.jpg"
+  },
+
+  "aboutDescription" : {
+    "description_1" : "IPCMP is a renowned Program modelled on the junior departments of world-leading conservatoires such as the Royal Colleges, Trinity Laban and Juilliard. It offers young Indian musicians the same rigorous training and preparation that their international peers receive before stepping into professional studies.",
+    "description_2" : "Launched by our Dean of studies Karl Lutchmayer (Professor at Trinity Laban, formerly Trinity College of Music for 15 years) in collaboration with Musee Musical, IPCMP was created to bridge the gap in India's music education and move beyond exam-focused learning to a holistic, conservatoire-style approach.",
+    "description_3" : "Now in its 5th year, IPCMP has already proven its impact as students taking up this Program are succeeding at international auditions with the same confidence and excellence as their counterparts abroad.",
+    "image":"/images/bg-piano-overlay1.jpg"
+  },
+
+  "features": [
+    {
+      "title": "World-Class Faculty",
+      "description": "Study under world-class classical musicians and conservatory-trained professionals with years of stage and teaching expertise.",
+      "icon": "award"
+    },
+    {
+      "title": "Performance Opportunities",
+      "description": "Showcase your talent in quarterly recitals, masterclasses, and collaborative ensemble performances at prestigious venues.",
+      "icon": "music"
+    },
+    {
+      "title": "Career Development",
+      "description": "Access industry connections, audition preparation, recording studio time, and personalized career mentorship programs.",
+      "icon": "briefcase"
+    }
+  ],
+  "featuredAlumni": {
+    "name": "Naren Shankar",
+    "instrument": "Pianist",
+    "currentPosition": "The IPCMP program was integral to me securing my position at the Royal Academy of Music. With Dr. Karl Lutchmayer’ oversight, I was able to confidently prepare my UK conservatoire applications and with his diligent guidance I was able to prepare myself for auditions in the UK. Soon after my auditions, I received offers with partial scholarship from the Royal Northern College of Music and the Guildhall school of Music and Drama in addition to my full scholarship to the Royal Academy of Music. Dr. Karl was very helpful in understanding the conservatoire process and offered suggestions and guidance along every step of the way",
+    "image": "/images/alumni/naren1.png",
+    "achievements": [
+      "Gold Prize in World Classical Music Awards 2022 Online",
+      "Second Place in ConBrio - 2023 National Open Piano Competition",
+      "Fifteen minute Performance at the National Centre for Performing Arts (NCPA) in Mumbai, India - September 2023",
+      "Thirty-five minute recital at the Bangalore School of Music (BSM) in Bangalore, India - September 2023",
+      "Forty-five minute recital at the Trinity School in Croydon, London - November 2024",
+      "Principal Trombonist in various musical Ensembles since 2021 - Madras Musical Association Symphony Orchestra,Genesis Chamber Orchestra and Chennai Youth Sinfonietta",
+      "Accompanied Various Vocalists and Violinists from across the country in Recitals and Concert programs."
+    ]
+  },
+  "aboutpage": "/images/about.jpg",
+  "whyIpcmp": "In India, Western music education has traditionally focused on graded exams, often at the expense of broader musical development. While such exams merely track progress in Europe — and are largely absent in the USA — in India they have become the core curriculum. This narrow approach has limited the growth of young musicians and contributed to the scarcity of Indian-born performers on the global stage. IPCMP was created to change this. By offering a holistic, conservatoire-style program, IPCMP nurtures students through their most critical stage of development. Students are trained not just to pass exams, but to become well-rounded, expressive musicians ready to succeed internationally.",
+  "images": "/images/alumni/Naren.jpg",
+  "alumniGrid": [
+    {
+      "name": "Naren Shankar",
+      "instrument": "Piano",
+      "achievement": "Successfully completed the Master class program",
+      "image": "/images/alumni/naren1.png"
+    },
+    {
+      "name": "Vamshika Sundar",
+      "instrument": "Vocals",
+      "achievement": "Successfully completed the Foundation program",
+      "image": "/images/alumni/Vamshika.jpeg"
+    },
+    {
+      "name": "Sai Vedanth",
+      "instrument": "Piano",
+      "achievement": "Successfully completed the Foundation program",
+      "image": "/images/alumni/Sai.jpeg"
+    },
+    {
+      "name": "Marcus Williams",
+      "instrument": "Piano",
+      "achievement": "Successfully completed the Foundation program",
+      "image": "/images/alumni/naren1.png"
+    }
+  ],
+  "masterTeacher": {
+    "name": "Dr. Karl lutchmayer",
+    "title": "Founder & Dean of Studies",
+    "credentials": [
+      "Studied: Trinity College of Music,  Royal College of Music, Moscow conservatory;",
+      "Qualifications: Master's in Performance (RCM), MPhil in Musicology (Oxford), PhD in Musicology (Cambridge);",
+      "First Steinway artist of Indian origin;",
+      "Professor at Trinity Laban (formerly Trinity College of Music) for 15 years",
+      "Guest lecturer at Juilliard and Manhattan schools of music and Oxford University"
+    ],
+    "bio": "Dr. Karl Lutchmayer is renowned as a concert pianist and lecturer. A Steinway Artist, he performs across the globe and has collaborated with conductors including Lorin Maazel and Sir Andrew Davis, performing at all the major London concert halls. Karl has broadcast on BBC Radio 3, All India Radio, and Classic FM, and is a regular chamber performer. A passionate advocate of contemporary music, he has given over 90 world premieres and inspired many works written especially for him.\n\nKarl’s London lecture-recital series, Conversational Concerts, has received critical and public acclaim. Following his landmark recitals celebrating the Liszt and Alkan Bicentenaries, he has been invited from four continents to give lecture-recitals. He holds an academic lectureship at Trinity Laban and is a regular guest lecturer at conservatoires worldwide, including the Juilliard and Manhattan Schools in New York.\n\nIn recent years, Karl has focused much of his attention on nurturing the Western Classical music scene in India. There, he supports young musicians and music teachers in reaching their potential and has been involved in audience development projects in many major cities. For his work in India, he was awarded the Bharat Gaurav (Pride of India) Lifetime Achievement Award in 2015.\n\nKarl studied at the Junior Department of Trinity College of Music and the Royal College of Music under Peter Wallfisch and John Barstow, also studying fugue and counterpoint with Edwin Roxburgh. Further studies included Lev Naumov at the Moscow Conservatoire and Martino Tirimo. His research interests cover Liszt, Alkan, Busoni, and Enescu, the Creative Transcription Network, reception theory, and piano recital programming. Residing in London, Karl also performs in the prog-rock band The Connoisseur, writes for Time Out, and continues to redefine the 21st-century musician with his dynamic performances and pioneering Conversational Concerts.",
+    "achievements": [
+      "The first musician to be awarded the Bharat Gaurav (Pride of India) award",
+      "International concert pianist performing worldwide.",
+      "Professor at Trinity Laban Conservatoire, London.",
+      "Renowned interpreter of Liszt and Busoni.",
+      "Promoter of Western classical music in India."
+    ],
+    "image": "/images/karl_1.jpg",
+    "image2": "/images/karl_2.jpg"
+  },
+  "academyFeatures": [
+    {
+      "title": "Program Philosophy",
+      "content": [
+      "Technical mastery and artistic expression on the principal instrument",
+      "Ensemble and collaborative performance",
+      "Music theory, aural skills, and music history",
+      "Audition preparation and professional performance guidance"
+      ]
+    },
+    {
+      "title": "Program Highlights",
+      "content": [
+      "Hybrid learning: online lessons & live masterclasses",
+      "Flexible: Foundation, Standard, Advanced pathways",
+      "International curriculum, European/American standards"
+      ]
+    },
+    {
+      "title": "Learning Outcomes",
+      "content": [
+      "Advanced proficiency in instrument or voice",
+      "Strong theoretical, aural, and historical knowledge",
+      "Solo and ensemble confidence",
+      "Audition/interview/app prep",
+      "Readiness for conservatory entry"
+      ]
+    },
+    {
+      "title": "Career Pathways",
+      "content": [
+      "International conservatories & music colleges",
+      "Professional performance (solo, group, session)",
+      "Teaching and education roles",
+      "Arts leadership/entrepreneurship"
+      ]
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Augustine Paul",
+      "instrument": "Vocals",
+      "credentials": " MA. LMusTCL, FRSL",
+      "specialization": "Augustine Paul is a renowned conductor, voice trainer, and music educator based in Chennai. Holding an L.Mus TCL from Trinity College, London, and a Master’s in English, he has over 30 years of teaching experience and has received multiple Best Teacher Awards from Trinity College of Music, Chennai Centre. He serves as the Music Director of the 135-year-old MMA Choir and Orchestra, leading concerts across India and abroad. Augustine is also the founder of Octet Cantabile and The Chromatics, and has collaborated with eminent artists including A. R. Rahman. His work spans choral direction, orchestral conducting, and international performances, making him a leading figure in India’s choral and classical music scene.",
+      "image": "/images/faculty/augustine.jpg"
+    },
+    {
+      "name": "Mitali Saraf",
+      "instrument": "Educator and pianist",
+      "credentials": " MA. LMusTCL, FRSL",
+      "specialization": "Mitali Saraf is a pianist and educator with a Bachelor’s and Master’s degree in Piano Performance from the Royal Conservatoire of Scotland, where she studied under Fali Pavri and Norman Beedie. She has performed internationally, conducted masterclasses, and coached young pianists. Currently pursuing her PhD with the Lakshminarayana Global Centre of Excellence, she focuses on arranging and performing Western orchestral compositions by Dr. L. Subramaniam. Mitali has served as Assistant Professor with LGCE (in collaboration with Jain and Vishwakarma Universities) and has taught at the SaPa School of Music, contributing to curriculum development. Passionate about education, she continues to inspire and mentor aspiring musicians.",
+      "image": "/images/faculty/mitali.jpg"
+    },
+    {
+      "name": "Shantanu Patel",
+      "instrument": "Pianist/ Conductor/ Music Educator/ Arranger",
+      "credentials": "M.M. Moscow Conservatory, Former touring concert pianist",
+      "specialization": "Having worked with renowned Indian film composers Dr. A.R. Rahman and Vishal Bhardwaj, Shantanu Patel showcases a rich and diverse skill set as a musician. Majoring in Classical Piano Performance, he is equally versatile in Jazz, Blues, Rock, and Heavy Metal. Alongside his performance career, Patel is recognized as “one of the leading music educators in India” by Serenade Magazine. He has served as Piano Faculty and Lecturer in Music at the KM Music Conservatory, founded by Oscar-winning composer Dr. A.R. Rahman.",
+      "image": "/images/faculty/Patel.jpeg"
+    },
+    {
+      "name": "Vivek Pal",
+      "instrument": "Piano, Music Theory, Composition, Music Pedagogy, Music Business Analytics, and Cultural Programming",
+      "credentials": "Graduate of Juilliard, 20 years with philharmonic orchestras",
+      "specialization": "Vivek serves as the Brand Ambassador for the Crescendo Summer Institute in Budapest, representing India on an international platform and contributing to global cultural exchange through performances, residencies, and educational initiatives. His engagement as a guest lecturer and masterclass mentor in the IPCMP Program at Musée Musical underscores his commitment to excellence in both performance and pedagogy.",
+      "image": "/images/faculty/Vivek.jpeg"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Foundation Program",
+      "duration": "12 months",
+      "subname": "New test",
+      "level": "Beginner to Intermediate",
+      "price": "₹3,600",
+      "priceDetail": "₹300/month or ₹3,240 paid annually",
+      "description": "Build a solid musical foundation with comprehensive training in technique, theory, and performance fundamentals.",
+      "outcomes": [
+        "Entry-level program for students beginning serious music study",
+        "Builds technique, repertoire, and musicianship",
+        "Prepares students for further study",
+        "Understand rhythm, scales, arpeggios, and basic harmonic progressions",
+        "Establish effective practice routines and goal-setting strategies"
+      ],
+      "curriculum": "Semester 1: Fundamentals & Technique | Semester 2: Repertoire Development & Performance Skills"
+    },
+    {
+      "name": "Intermediate Program",
+      "duration": "24 months",
+      "level": "Intermediate to Advanced",
+      "price": "₹6,750",
+      "priceDetail": "₹375/month or ₹6,075 paid annually",
+      "description": "Advance your artistry with challenging repertoire, ensemble experience, and professional performance preparation.",
+      "outcomes": [
+        "For committed students aiming for conservatory entry",
+        "Comprehensive training in performance, theory, aural skills, history, and ensemble work",
+        "Includes audition coaching and interview preparation",
+        "Highly motivated students may complete faster"
+      ],
+      "curriculum": "Semester 1-2: Advanced Technique & Repertoire | Semester 3: Performance & Competition Preparation"
+    },
+    {
+      "name": "Masterclass Program",
+      "duration": "24 months (accelerated possible)",
+      "level": "Advanced to Professional",
+      "price": "₹12,000",
+      "priceDetail": "₹500/month or ₹10,800 paid annually",
+      "description": "Achieve professional-level artistry with intensive training, industry connections, and career launch preparation.",
+      "outcomes": [
+        "For students at approximately Grade 8 standard or equivalent",
+        "Intense, audition-focused training in performance, repertoire, and academics",
+        "Exceptional students may complete in one year"
+      ],
+      "curriculum": "Year 1: Professional Repertoire & Technique Mastery | Year 2: Career Development & Industry Integration"
+    }
+  ],
+
+  "curriculamprograms": [
+    {
+      "name": "Curriculum Components",
+      "points": [
+        "Instrumental Study (Principal Study): Personalized one-to-one lessons focusing on technique, interpretation, and repertoire.",
+        "Music Theory: Harmony, analysis, counterpoint, arrangement, and composition (~16 hours/semester)",
+        "Music History: From Baroque to Modern; repertoire-focused (~12 hours/semester)",
+        "Aural / Ear Training: Sight-singing, interval/chord recognition, rhythmic dictation (~12 hours/semester)",
+        "Collaborative Music / Chamber: Ensemble skills, accompaniment, and group rehearsals (~8 hours/semester)"
+      ]
+    },
+    {
+      "name": "Mode & Duration",
+      "points": [
+        "Delivery: Hybrid (online + in-person masterclasses)",
+        "Typical Duration: 2 years (4 semesters)",
+        "Semester Structure: 16 instructional weeks + breaks for board exams",
+        "Weekly Commitment: ~4 hours directed study + private practice"
+      ]
+    },
+    {
+      "name": "Eligibility & Audition Format",
+      "points": [
+        "Prerequisites: Minimum Grade 5 or equivalent in Western classical music (Foundation: Grade 3+ recommended)",
+        "Play and record two contrasting pieces (≥1 minute each)",
+        "Submit a short paragraph (≤300 words) explaining motivation to join IPCMP",
+        "Email submission to: ipcmp@museemusical.in"
+      ]
+    },
+    {
+      "name": "How to Apply",
+      "points": [
+        "Send your audition videos and bio to the email provided",
+        "Submissions reviewed by the Dean of the Program",
+        "Shortlisted candidates invited for an online/offline interview with Dean Karl Lutchmayer",
+        "Successful students receive a final call with course placement, fee details, and Program expectations"
+      ]
+    },
+    {
+      "name": "Assessment & Progress Tracking",
+      "points": [
+        "Ongoing formative assessments with faculty feedback",
+        "Semester-end performance and written/aural evaluations",
+        "Individual progress sheets track lessons, repertoire, exam readiness, and audition milestones"
+      ]
+    }
+  ]
+}
