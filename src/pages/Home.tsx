@@ -76,12 +76,6 @@ export default function Home() {
                     aria-hidden="true"
                 />
 
-                {/* gradient overlay */}
-                {/* <div className="absolute inset-0 bg-gradient-to-br from-black/10 via-transparent to-yellow-50 mix-blend-multiply pointer-events-none" /> */}
-
-                {/* subtle blurred piano texture layer */}
-                {/* <div className="absolute inset-0 bg-[url('/images/piano-texture.png')] bg-center bg-cover opacity-10 blur-sm pointer-events-none" /> */}
-
                 {/* content */}
                 <div className="relative z-20 max-w-6xl mx-auto px-6 text-center">
                     <motion.h1
