@@ -83,7 +83,7 @@ export default function Home() {
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true, amount: 0.4 }}
                         transition={{ duration: 0.9, ease: 'easeOut' }}
-                        className="text-5xl md:text-7xl font-extrabold leading-tight drop-shadow-md text-white"
+                        className="text-5xl md:text-7xl font-extrabold leading-tight drop-shadow-md text-yellow-500"
                     >
                         {hero.headline}
                     </motion.h1>

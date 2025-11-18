@@ -1,11 +1,14 @@
 import { Link, useLocation } from 'react-router-dom';
 import { Music, Menu, X } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import Modal from "../components/Modal";
+import ContactForm from "../components/ContactForm";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
+  const [openModal, setOpenModal] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -87,12 +90,26 @@ export default function Header() {
                   ></span>
                 </Link>
               ))}
-              <Link
+              {/* <Link
                 to="/contact"
                 className="bg-yellow-400 text-charcoal-900 px-6 py-2.5 rounded-lg font-semibold hover:bg-yellow-500 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5"
               >
                 Apply Now
-              </Link>
+              </Link> */}
+              <button
+                  onClick={() => setOpenModal(true)}
+                  className="bg-yellow-400 text-charcoal-900 px-6 py-2.5 rounded-lg font-semibold hover:bg-yellow-500 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5"
+                >
+                  Apply Now
+                </button>
+
+                <Modal isOpen={openModal} onClose={() => setOpenModal(false)}>
+                  <h2 className="text-3xl font-extrabold text-charcoal-900 mb-6">
+                    Send Us a Message
+                  </h2>
+
+                  <ContactForm />
+                </Modal>
             </div>
 
             {/* Mobile Menu Button */}

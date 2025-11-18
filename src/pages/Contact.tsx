@@ -29,13 +29,17 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen bg-white">
-      <section className="pt-32 pb-20" style={{ backgroundColor: "#fdfbe8" }}>
+      {/* <section className="pt-32 pb-20" style={{ backgroundColor: "#fdfbe8" }}> */}
+      <section
+        className="relative bg-cover bg-center bg-no-repeat pt-32 pb-16"
+        style={{ backgroundImage: "url('/images/bgvocal.png')" }}
+      >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h1 className="text-5xl md:text-6xl font-bold text-charcoal-900 mb-6">
+            <h1 className="text-5xl md:text-6xl font-bold text-yellow-500 mb-6">
               Get In Touch
             </h1>
-            <p className="text-xl text-charcoal-700 max-w-3xl mx-auto">
+            <p className="text-xl text-white max-w-3xl mx-auto">
               Take the first step toward your musical career. We're here to answer your questions and guide you through the enrollment process.
             </p>
           </div>
@@ -52,7 +56,7 @@ export default function Contact() {
                 Send Us a Message
               </h2>
               <div className="bg-white rounded-3xl shadow-2xl p-10 border border-gray-100 hover:shadow-yellow-200 transition-shadow duration-500">
-                <ContactForm />
+                <ContactForm/>
               </div>
             </div>
 
@@ -111,13 +115,13 @@ export default function Contact() {
 
                     {/* Hours */}
                     <div className="flex items-start gap-5">
-                      <div className="bg-white p-4 rounded-xl shadow-md">
+                      {/* <div className="bg-white p-4 rounded-xl shadow-md">
                         <Clock className="w-7 h-7 text-charcoal-900" />
-                      </div>
-                      <div>
+                      </div> */}
+                      {/* <div>
                         <h3 className="font-semibold text-charcoal-900 mb-1">Hours</h3>
                         <p className="text-charcoal-800">{academy.contact.hours}</p>
-                      </div>
+                      </div> */}
                     </div>
                   </div>
                 </div>
@@ -164,7 +168,7 @@ export default function Contact() {
                 Ready to Start Your Journey?
               </h2>
               <p className="text-xl text-charcoal-800 mb-10">
-                Join our upcoming open house to tour the facilities, meet the faculty, and experience a sample lesson.
+                Take the first step toward mastering your musical goals today.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
@@ -184,9 +188,9 @@ export default function Contact() {
 
             {/* Right Content (map, smaller side) */}
             <div className="observe-animation opacity-0">
-              <h2 className="text-3xl font-bold text-charcoal-900 mb-6 text-center lg:text-left">
+              {/* <h2 className="text-3xl font-bold text-charcoal-900 mb-6 text-center lg:text-left">
                 Visit Our Campus
-              </h2>
+              </h2> */}
               <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
                 <iframe
                   src={academy.contact.mapEmbed}
@@ -200,9 +204,6 @@ export default function Contact() {
                   className="w-full"
                 ></iframe>
               </div>
-              <p className="text-charcoal-700 mt-4 text-center lg:text-left">
-                Located in the heart of the Arts District, our campus features state-of-the-art facilities and easy access to cultural venues.
-              </p>
             </div>
           </div>
         </div>

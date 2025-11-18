@@ -35,20 +35,24 @@ export default function Courses() {
 
   return (
     <div className="min-h-screen bg-[#fdfbe8]">
-      <section className="bg-[#fdfbe8] pt-32 pb-20">
+      <section
+        className="relative bg-cover bg-center bg-no-repeat pt-32 pb-16"
+        style={{ backgroundImage: "url('/images/coursebg.png')" }}
+      >
+      {/* <section className="bg-[#fdfbe8] pt-32 pb-20"> */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h1 className="text-5xl md:text-6xl font-bold text-charcoal-900 mb-6">
+            <h1 className="text-5xl md:text-6xl font-bold text-yellow-500 mb-6">
               Our Programs
             </h1>
-            <p className="text-xl text-charcoal-700 max-w-3xl mx-auto">
+            <p className="text-xl text-white max-w-3xl mx-auto">
               Structured pathways designed to transform aspiring musicians into professional artists
             </p>
           </div>
         </div>
       </section>
 
-      <section className="bg-[#fdfbe8]">
+      <section className="pt-32 bg-[#fdfbe8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-20">
             {programs.map((program, index) => (
@@ -173,7 +177,7 @@ export default function Courses() {
         </div>
       </section>
 
-      <section className="py-20 bg-[#fdfbe8]">
+      {/* <section className="py-20 bg-[#fdfbe8]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
             <h2 className="text-3xl font-bold text-charcoal-900 mb-6 text-center">
@@ -214,7 +218,7 @@ export default function Courses() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       <section className="py-20 bg-[#fdfbe8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
