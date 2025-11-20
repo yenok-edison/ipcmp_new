@@ -45,15 +45,7 @@ export default function Home() {
         }
     };
 
-    // framer-motion variants
-    // const containerVariants = {
-    //     hidden: {},
-    //     visible: { transition: { staggerChildren: 0.12 } },
-    // };
-    // const cardVariant = {
-    //     hidden: { opacity: 0, y: 18, scale: 0.98 },
-    //     visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.6, ease: 'easeOut' } },
-    // };
+   
     const featuresContainerVariants = {
     hidden: {},
     visible: { transition: { staggerChildren: 0.06 } },
@@ -211,7 +203,7 @@ export default function Home() {
                 <div className="relative z-10 max-w-7xl mx-auto px-6">
                     <div className="text-center mb-12 observe-animation">
                     <h2 className="text-4xl md:text-5xl font-bold text-charcoal-900 mb-4">Featured Alumni Success</h2>
-                    <p className="text-lg text-charcoal-700">Meet one of our distinguished graduates</p>
+                    <p className="text-xl text-charcoal-700">Meet one of our distinguished graduates</p>
                     </div>
 
                     <motion.div
@@ -249,7 +241,7 @@ export default function Home() {
                             <div className="mt-6 text-center">
                             <h3 className="text-2xl md:text-3xl font-bold text-charcoal-900">{featuredAlumni.name}</h3>
                             <p className="text-sm md:text-lg text-charcoal-800 font-semibold mt-1">{featuredAlumni.instrument}</p>
-                            <p className="text-sm text-charcoal-700 mt-2">{featuredAlumni.currentPosition}</p>
+                            {/* <p className="text-sm text-charcoal-700 mt-2">{featuredAlumni.currentPosition}</p> */}
                             </div>
                         </div>
                         </div>
@@ -259,10 +251,10 @@ export default function Home() {
                             <div>
                                 <div className="flex items-center gap-3 mb-6">
                                 <Trophy className="w-6 h-6 text-yellow-400" />
-                                <h4 className="text-xl font-bold text-charcoal-900">Achievements</h4>
+                                <h4 className="text-xl font-bold text-charcoal-900">Success Story</h4>
                                 </div>
-
-                                <motion.ul
+                                <p className="text-xl text-charcoal-700 mt-8">{featuredAlumni.currentPosition}</p>
+                                {/* <motion.ul
                                 initial="hidden"
                                 whileInView="visible"
                                 viewport={{ once: true, amount: 0.2 }}
@@ -281,7 +273,7 @@ export default function Home() {
                                     <span className="text-charcoal-700 leading-relaxed">{a}</span>
                                     </motion.li>
                                 ))}
-                                </motion.ul>
+                                </motion.ul> */}
                             </div>
 
                         </div>
@@ -295,7 +287,7 @@ export default function Home() {
                 <div className="relative z-10 max-w-7xl mx-auto px-6">
                     <div className="text-center mb-12 observe-animation">
                     <h2 className="text-4xl md:text-5xl font-bold mb-4 text-charcoal-900">Our Alumni Network</h2>
-                    <p className="text-lg text-charcoal-700">Join a community of musicians performing worldwide</p>
+                    <p className="text-xl text-charcoal-700">Join a community of musicians performing worldwide</p>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -340,7 +332,7 @@ export default function Home() {
             <section className="relative py-24 bg-gradient-to-br from-yellow-400 to-yellow-500 text-center overflow-hidden">
                 <div className="relative z-10 max-w-4xl mx-auto px-6 observe-animation">
                     <h2 className="text-4xl md:text-5xl font-bold text-charcoal-900 mb-6">Ready to Begin Your Musical Journey?</h2>
-                    <p className="text-xl text-charcoal-800 mb-8">Join hundreds of successful musicians who started their careers at IPCMP</p>
+                    {/* <p className="text-xl text-charcoal-800 mb-8">Join hundreds of successful musicians who started their careers at IPCMP</p> */}
                     <motion.div whileHover={{ scale: 1.05 }}>
                         <Link
                             to="/contact"

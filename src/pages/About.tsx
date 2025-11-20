@@ -96,59 +96,7 @@ export default function About() {
         </div>
       </section>
 
-      {/* Features Accordion Section */}
-      {/* <section className="relative py-32 bg-gradient-to-br from-yellow-50 via-white to-gray-100">
-        <div className="absolute inset-0 pointer-events-none">
-          <div className="w-96 h-96 bg-yellow-100 rounded-full blur-3xl opacity-30 animate-pulse absolute top-0 left-0"></div>
-          <div className="w-96 h-96 bg-yellow-200 rounded-full blur-3xl opacity-20 animate-pulse absolute bottom-0 right-0"></div>
-        </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <header className="mb-16 text-center">
-            <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">
-              Why IPCMP Was Created
-            </h2>
-            <p className="mt-4 text-lg md:text-xl text-gray-700 max-w-3xl mx-auto leading-relaxed">
-              {whyIpcmp}
-            </p>
-          </header>
-          <div className="max-w-4xl mx-auto space-y-6 md:space-y-8">
-            {academyFeatures.map((feature, idx) => (
-              <div
-                key={idx}
-                className={`overflow-hidden bg-white rounded-2xl shadow-2xl border border-yellow-100 transition-transform duration-500 ease-in-out ${
-                  expandedFeature === idx ? 'scale-100 opacity-100' : 'scale-95 opacity-90'
-                }`}
-                style={{ transitionDelay: `${idx * 100}ms` }}
-              >
-                <button
-                  onClick={() => toggleFeature(idx)}
-                  className="w-full px-6 py-4 flex items-center justify-between focus:outline-none focus:ring-2 focus:ring-yellow-400 hover:bg-yellow-50 transition-colors duration-300"
-                  aria-expanded={expandedFeature === idx}
-                >
-                  <h3 className="text-lg md:text-xl font-semibold text-gray-900 text-left">
-                    {feature.title}
-                  </h3>
-                  {expandedFeature === idx ? (
-                    <ChevronUp className="w-6 h-6 text-yellow-500" />
-                  ) : (
-                    <ChevronDown className="w-6 h-6 text-gray-400" />
-                  )}
-                </button>
-                {expandedFeature === idx && (
-                  <div className="px-6 pb-4 animate-fade-in">
-                    <ul className="list-disc list-inside text-gray-700 space-y-1 md:space-y-2">
-                      {feature.content.map((point, i) => (
-                        <li key={i}>{point}</li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section> */}
-      <section className="relative py-32">
+      <section className="relative py-32 bg-[#fdfbe8]">
         {/* Background layer: gradient + image + subtle vignette + static blobs */}
         <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
           {/* Image + color tint using multiple backgrounds and CSS filters */}
@@ -222,15 +170,22 @@ export default function About() {
       </section>
 
       {/* Faculty Section */}
-      <section className="py-24 bg-gradient-to-br from-white via-yellow-50 to-gray-50">
+      <section className="py-24 bg-[#fdfbe8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-center gap-3 mb-4">
+            {/* <div className="flex flex-col sm:flex-row sm:items-center justify-center gap-3 mb-4">
               <Users className="w-10 h-10 text-yellow-500" />
               <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">
                 Meet Our Faculty
               </h2>
+            </div> */}
+            <div className="flex flex-col items-center sm:flex-row sm:items-center justify-center gap-3 mb-4">
+              {/* <Users className="w-10 h-10 text-yellow-500" /> */}
+              <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight text-center sm:text-left">
+                Meet Our Faculty
+              </h2>
             </div>
+
             <p className="text-lg md:text-xl text-gray-700 max-w-2xl mx-auto">
               Learn from world-class musicians and dedicated educators
             </p>
@@ -268,7 +223,7 @@ export default function About() {
       </section>
 
       {/* Faculty Videos Section */}
-      <section className="py-24 bg-gradient-to-br from-gray-50 via-white to-yellow-50">
+      <section className="py-24 bg-[#fdfbe8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight">
@@ -328,7 +283,7 @@ export default function About() {
             href="/contact"
             className="inline-block bg-charcoal-900 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-charcoal-800 transition duration-300 hover:shadow-xl hover:-translate-y-1"
           >
-            Schedule a Visit
+            Apply Now
           </a>
         </div>
       </section>

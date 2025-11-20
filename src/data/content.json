@@ -4,7 +4,7 @@
     "tagline": "Transform your musical passion into professional mastery",
     "description": "Where aspiring musicians become performing artists through world-class instruction and immersive performance experiences.",
     "contact": {
-      "phone": "+91 9854215263",
+      "phone": "+91 88672 70986",
       "email": "ipcmp@museemusical.in",
       "address": "73, Anna Salai, near Devi Theatre, Mount Road, Border Thottam, Padupakkam, Triplicane, Chennai, Tamil Nadu 600002",
       "hours": "Monday - Saturday: 10:00 AM - 8:00 PM, Sunday: 08:00 AM - 08:00 PM",
@@ -21,7 +21,7 @@
     "headline": "India's Gateway to Global Music Education",
     "subheadline": "IPCMP is India's first structured Program designed to prepare young musicians for higher professional studies at leading international conservatoires and universities.",
     "cta": "Explore",
-    "image": "/images/piano.jpg"
+    "image": "/images/black.jpg"
   },
 
   "aboutDescription" : {
@@ -44,7 +44,7 @@
     },
     {
       "title": "Career Development",
-      "description": "Access industry connections, audition preparation, recording studio time, and personalized career mentorship programs.",
+      "description": "Access industry connections, audition preparation, and personalized career mentorship programs.",
       "icon": "briefcase"
     }
   ],
@@ -70,7 +70,7 @@
     {
       "name": "Naren Shankar",
       "instrument": "Piano",
-      "achievement": "Successfully completed the Master class program",
+      "achievement": "Successfully completed the Advanced program",
       "image": "/images/alumni/naren1.png"
     },
     {
@@ -162,14 +162,14 @@
     {
       "name": "Mitali Saraf",
       "instrument": "Educator and pianist",
-      "credentials": "Artist Diploma (Royal Birmingham Conservatoire), MMus (Royal Conservatoire of Scotland), BMus (Middlesex University), and a Diploma in Higher Music Education (KM College of Music & Technology).",
-      "specialization": "Mitali Saraf is a pianist and educator with a Bachelor’s and Master’s degree in Piano Performance from the Royal Conservatoire of Scotland, where she studied under Fali Pavri and Norman Beedie. She has performed internationally, conducted masterclasses, and coached young pianists. Currently pursuing her PhD with the Lakshminarayana Global Centre of Excellence, she focuses on arranging and performing Western orchestral compositions by Dr. L. Subramaniam. Mitali has served as Assistant Professor with LGCE (in collaboration with Jain and Vishwakarma Universities) and has taught at the SaPa School of Music, contributing to curriculum development. Passionate about education, she continues to inspire and mentor aspiring musicians.",
+      "credentials": "Bachelors in piano performance and Masters in piano performance from the Royal Conservatoire of Scotland",
+      "specialization": "She studied under Fali Pavri and Norman Beedie. She has performed internationally, conducted masterclasses, and coached young pianists. Currently pursuing her PhD with the Lakshminarayana Global Centre of Excellence, she focuses on arranging and performing Western orchestral compositions by Dr. L. Subramaniam. Mitali has served as Assistant Professor with LGCE (in collaboration with Jain and Vishwakarma Universities) and has taught at the SaPa School of Music, contributing to curriculum development. Passionate about education, she continues to inspire and mentor aspiring musicians.",
       "image": "/images/faculty/mitali.jpg"
     },
     {
       "name": "Shantanu Patel",
       "instrument": "Pianist/ Conductor/ Music Educator/ Arranger",
-      "credentials": "M.M. Moscow Conservatory, Former touring concert pianist",
+      "credentials": "Artist Diploma (Royal Birmingham Conservatoire), MMus (Royal Conservatoire of Scotland), BMus (Middlesex University), and a Diploma in Higher Music Education (KM College of Music & Technology).",
       "specialization": "Having worked with renowned Indian film composers Dr. A.R. Rahman and Vishal Bhardwaj, Shantanu Patel showcases a rich and diverse skill set as a musician. Majoring in Classical Piano Performance, he is equally versatile in Jazz, Blues, Rock, and Heavy Metal. Alongside his performance career, Patel is recognized as “one of the leading music educators in India” by Serenade Magazine. He has served as Piano Faculty and Lecturer in Music at the KM Music Conservatory, founded by Oscar-winning composer Dr. A.R. Rahman.",
       "image": "/images/faculty/Patel.jpeg"
     },
@@ -201,7 +201,7 @@
     },
     {
       "name": "Intermediate Program",
-      "duration": "24 months",
+      "duration": "36 months",
       "level": "Intermediate to Advanced",
       "price": "₹6,750",
       "priceDetail": "₹375/month or ₹6,075 paid annually",
@@ -215,7 +215,7 @@
       "curriculum": "Semester 1-2: Advanced Technique & Repertoire | Semester 3: Performance & Competition Preparation"
     },
     {
-      "name": "Masterclass Program",
+      "name": "Advanced Program",
       "duration": "24 months (accelerated possible)",
       "level": "Advanced to Professional",
       "price": "₹12,000",

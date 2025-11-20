@@ -122,7 +122,7 @@ export default function Footer() {
                   to="/courses"
                   className="text-gray-400 hover:text-yellow-400 transition-colors duration-300 text-sm"
                 >
-                  Master Class Program
+                  Advanced Program
                 </Link>
               </li>
             </ul>

@@ -37,7 +37,7 @@ export default function Courses() {
     <div className="min-h-screen bg-[#fdfbe8]">
       <section
         className="relative bg-cover bg-center bg-no-repeat pt-32 pb-16"
-        style={{ backgroundImage: "url('/images/coursebg.png')" }}
+        style={{ backgroundImage: "url('/images/piano1.jpg')" }}
       >
       {/* <section className="bg-[#fdfbe8] pt-32 pb-20"> */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -57,17 +57,20 @@ export default function Courses() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-20">
             {programs.map((program, index) => (
               <div
+                // key={index}
+                // className={`observe-animation opacity-0 bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 ${
+                //   index === 1 ? 'lg:scale-105 border-4 border-yellow-400' : ''
+                // }`}
+                // style={{ animationDelay: `${index * 150}ms` }}
                 key={index}
-                className={`observe-animation opacity-0 bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 ${
-                  index === 1 ? 'lg:scale-105 border-4 border-yellow-400' : ''
-                }`}
+                className="observe-animation opacity-0 bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 border-4 border-yellow-400"
                 style={{ animationDelay: `${index * 150}ms` }}
               >
-                {index === 1 && (
+                {/* {index === 1 && (
                   <div className="bg-yellow-400 text-charcoal-900 text-center py-2 font-bold text-sm">
                     MOST POPULAR
                   </div>
-                )}
+                )} */}
 
                 <div className="p-8">
                   <h3 className="text-3xl font-bold text-charcoal-900 mb-2">
@@ -132,13 +135,19 @@ export default function Courses() {
                     )}
                   </div>
 
-                  <Link
+                  {/* <Link
                     to="/contact"
                     className={`block w-full text-center py-3 px-6 rounded-lg font-semibold transition-all duration-300 ${
                       index === 1
                         ? 'bg-yellow-400 text-charcoal-900 hover:bg-yellow-500 hover:shadow-lg'
                         : 'bg-charcoal-900 text-white hover:bg-charcoal-800 hover:shadow-lg'
                     }`}
+                  >
+                    Apply Now
+                  </Link> */}
+                  <Link
+                    to="/contact"
+                    className="block w-full text-center py-3 px-6 rounded-lg font-semibold transition-all duration-300 bg-charcoal-900 text-white hover:bg-charcoal-800 hover:shadow-lg"
                   >
                     Apply Now
                   </Link>

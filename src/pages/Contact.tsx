@@ -52,7 +52,7 @@ export default function Contact() {
             
             {/* Contact Form Section */}
             <div className="observe-animation opacity-0">
-              <h2 className="text-4xl font-extrabold text-charcoal-900 mb-10 tracking-tight">
+              <h2 className="text-4xl font-extrabold text-charcoal-900 mb-10 tracking-tight text-center">
                 Send Us a Message
               </h2>
               <div className="bg-white rounded-3xl shadow-2xl p-10 border border-gray-100 hover:shadow-yellow-200 transition-shadow duration-500">
@@ -63,7 +63,7 @@ export default function Contact() {
             {/* Contact Information Section */}
             <div className="observe-animation opacity-0 space-y-12">
               <div>
-                <h2 className="text-4xl font-extrabold text-charcoal-900 mb-10 tracking-tight">
+                <h2 className="text-4xl font-extrabold text-charcoal-900 mb-10 tracking-tight text-center">
                   Contact Information
                 </h2>
 
