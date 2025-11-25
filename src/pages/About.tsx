@@ -42,17 +42,6 @@ export default function About() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Teacher Images */}
-            <div className="space-y-6 lg:space-y-12">
-              {[masterTeacher.image, masterTeacher.image2].map((src, idx) => (
-                <div
-                  key={idx}
-                  className="aspect-square rounded-3xl overflow-hidden shadow-2xl transform transition duration-500 hover:scale-105"
-                >
-                  <img src={src} alt={masterTeacher.name} className="w-full h-full object-cover" />
-                </div>
-              ))}
-            </div>
-            {/* Teacher Content */}
             <div>
               <h2 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 mb-4">
                 {masterTeacher.name}
@@ -74,11 +63,17 @@ export default function About() {
                 </ul>
               </div>
               {/* Bio */}
-              <div className="mt-8 prose prose-lg text-gray-700 max-w-none">
+              {/* <div className="mt-8 prose prose-lg text-gray-700 max-w-none">
                 {masterTeacher.bio.split('\n\n').map((para, i) => (
                   <p key={i}>{para}</p>
                 ))}
+              </div> */}
+              <div className="mt-8 prose prose-lg text-gray-700 max-w-none">
+                {masterTeacher.bio.split('\n\n').map((para, i) => (
+                  <p key={i} className="mb-4">{para}</p>
+                ))}
               </div>
+
               {/* Achievements */}
               <div className="mt-8 bg-gradient-to-r from-yellow-100 via-yellow-50 to-white rounded-2xl p-6 md:p-8 border border-yellow-300 shadow-lg hover:shadow-xl transition-shadow duration-300">
                 <div className="flex items-center gap-3 mb-4">
@@ -92,6 +87,64 @@ export default function About() {
                 </ul>
               </div>
             </div>
+            {/* <div className="space-y-6 lg:space-y-12">
+              {[masterTeacher.image, masterTeacher.image2].map((src, idx) => (
+                <div
+                  key={idx}
+                  className="aspect-square rounded-3xl overflow-hidden shadow-2xl transform transition duration-500 hover:scale-105"
+                >
+                  <img src={src} alt={masterTeacher.name} className="w-full h-full object-cover" />
+                </div>
+              ))}
+            </div> */}
+            <div className="space-y-6 lg:space-y-12">
+              {/* Images */}
+              {[masterTeacher.image, masterTeacher.image2].map((src, idx) => (
+                <div
+                  key={idx}
+                  className="aspect-square rounded-3xl overflow-hidden shadow-2xl transform transition duration-500 hover:scale-105"
+                >
+                  <img
+                    src={src}
+                    alt={masterTeacher.name}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              ))}
+
+              {/* YouTube Video Card */}
+              <a
+                href={masterTeacher.youtubeLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block rounded-3xl overflow-hidden shadow-2xl transform transition duration-500 hover:scale-105 relative w-full"
+                style={{ height: "360px" }} // smaller height
+              >
+                {/* Cover Image */}
+                <img
+                  src={masterTeacher.videoCoverImage}
+                  alt="Video Cover"
+                  className="w-full h-full object-cover"
+                />
+
+                {/* Play Button Overlay */}
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="w-20 h-20 bg-white bg-opacity-80 rounded-full flex items-center justify-center shadow-xl">
+                    <svg
+                      className="w-10 h-10 text-red-600"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path d="M6 4l12 6-12 6V4z" />
+                    </svg>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+
+            {/* Teacher Content */}
+            
           </div>
         </div>
       </section>

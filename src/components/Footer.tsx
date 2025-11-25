@@ -48,7 +48,7 @@ export default function Footer() {
               >
                 <Youtube className="w-5 h-5" />
               </a>
-              <a
+              {/* <a
                 href={academy.social.twitter}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -56,7 +56,7 @@ export default function Footer() {
                 aria-label="Twitter"
               >
                 <Twitter className="w-5 h-5" />
-              </a>
+              </a> */}
             </div>
           </div>
 

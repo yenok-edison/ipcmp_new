@@ -26,7 +26,7 @@
 
   "aboutDescription" : {
     "description_1" : "IPCMP is a renowned Program modelled on the junior departments of world-leading conservatoires such as the Royal Colleges, Trinity Laban and Juilliard. It offers young Indian musicians the same rigorous training and preparation that their international peers receive before stepping into professional studies.",
-    "description_2" : "Launched by our Dean of studies Karl Lutchmayer (Professor at Trinity Laban, formerly Trinity College of Music for 15 years) in collaboration with Musee Musical, IPCMP was created to bridge the gap in India's music education and move beyond exam-focused learning to a holistic, conservatoire-style approach.",
+    "description_2" : "Launched by our Dean of studies Karl Lutchmayer (Professor at Trinity Laban, formerly Trinity College of Music, for 15 years) in collaboration with Musee Musical, IPCMP was created to bridge the gap in India's music education and move beyond exam-focused learning to a holistic, conservatoire-style approach.",
     "description_3" : "Now in its 5th year, IPCMP has already proven its impact as students taking up this Program are succeeding at international auditions with the same confidence and excellence as their counterparts abroad.",
     "image":"/images/bg-piano-overlay1.jpg"
   },
@@ -84,12 +84,6 @@
       "instrument": "Piano",
       "achievement": "Successfully completed the Foundation program",
       "image": "/images/alumni/Sai.jpeg"
-    },
-    {
-      "name": "Marcus Williams",
-      "instrument": "Piano",
-      "achievement": "Successfully completed the Foundation program",
-      "image": "/images/alumni/naren1.png"
     }
   ],
   "masterTeacher": {
@@ -106,12 +100,14 @@
     "achievements": [
       "The first musician to be awarded the Bharat Gaurav (Pride of India) award",
       "International concert pianist performing worldwide.",
-      "Professor at Trinity Laban Conservatoire, London.",
       "Renowned interpreter of Liszt and Busoni.",
       "Promoter of Western classical music in India."
     ],
     "image": "/images/karl_1.jpg",
-    "image2": "/images/karl_2.jpg"
+    "image2": "/images/karl_2.jpg",
+    "youtubeLink": "https://www.youtube.com/watch?v=QmZtitrmPys",
+    "videoCoverImage": "/images/Karl 1.jpg"
+
   },
   "academyFeatures": [
     {
@@ -201,7 +197,7 @@
     },
     {
       "name": "Intermediate Program",
-      "duration": "36 months",
+      "duration": "48 months",
       "level": "Intermediate to Advanced",
       "price": "₹6,750",
       "priceDetail": "₹375/month or ₹6,075 paid annually",

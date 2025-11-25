@@ -137,7 +137,7 @@ export default function Contact() {
                       { href: academy.social.facebook, icon: <Facebook className="w-6 h-6" />, label: "Facebook" },
                       { href: academy.social.instagram, icon: <Instagram className="w-6 h-6" />, label: "Instagram" },
                       { href: academy.social.youtube, icon: <Youtube className="w-6 h-6" />, label: "YouTube" },
-                      { href: academy.social.twitter, icon: <Twitter className="w-6 h-6" />, label: "Twitter" },
+                      // { href: academy.social.twitter, icon: <Twitter className="w-6 h-6" />, label: "Twitter" },
                     ].map((social, idx) => (
                       <a
                         key={idx}
