@@ -30,11 +30,19 @@ export default function Contact() {
   return (
     <div className="min-h-screen bg-white">
       {/* <section className="pt-32 pb-20" style={{ backgroundColor: "#fdfbe8" }}> */}
-      <section
+      {/* <section
         className="relative bg-cover bg-center bg-no-repeat pt-32 pb-16"
         style={{ backgroundImage: "url('/images/bgvocal.png')" }}
-      >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      > */}
+      <section className="relative pt-32 pb-16 overflow-hidden">
+        <img
+          src="/images/bgvocal.webp"
+          alt="Vocal training background"
+          className="absolute inset-0 w-full h-full object-cover"
+          loading="lazy"
+        />
+        {/* <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> */}
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h1 className="text-5xl md:text-6xl font-bold text-yellow-500 mb-6">
               Get In Touch

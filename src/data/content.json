@@ -28,7 +28,7 @@
     "description_1" : "IPCMP is a renowned Program modelled on the junior departments of world-leading conservatoires such as the Royal Colleges, Trinity Laban and Juilliard. It offers young Indian musicians the same rigorous training and preparation that their international peers receive before stepping into professional studies.",
     "description_2" : "Launched by our Dean of studies Karl Lutchmayer (Professor at Trinity Laban, formerly Trinity College of Music, for 15 years) in collaboration with Musee Musical, IPCMP was created to bridge the gap in India's music education and move beyond exam-focused learning to a holistic, conservatoire-style approach.",
     "description_3" : "Now in its 5th year, IPCMP has already proven its impact as students taking up this Program are succeeding at international auditions with the same confidence and excellence as their counterparts abroad.",
-    "image":"/images/bg-piano-overlay1.jpg"
+    "image":"/images/bg-piano-overlay1.webp"
   },
 
   "features": [
@@ -65,13 +65,19 @@
   },
   "aboutpage": "/images/about.jpg",
   "whyIpcmp": "In India, Western music education has traditionally focused on graded exams, often at the expense of broader musical development. While such exams merely track progress in Europe — and are largely absent in the USA — in India they have become the core curriculum. This narrow approach has limited the growth of young musicians and contributed to the scarcity of Indian-born performers on the global stage. IPCMP was created to change this. By offering a holistic, conservatoire-style program, IPCMP nurtures students through their most critical stage of development. Students are trained not just to pass exams, but to become well-rounded, expressive musicians ready to succeed internationally.",
-  "images": "/images/alumni/Naren.jpg",
+  "images": "/images/alumni/Naren11.jpg",
   "alumniGrid": [
     {
       "name": "Naren Shankar",
       "instrument": "Piano",
       "achievement": "Successfully completed the Advanced program",
-      "image": "/images/alumni/naren1.png"
+      "image": "/images/alumni/Naren1.jpg"
+    },
+    {
+      "name": "Saravanan Veerapathiran",
+      "instrument": "Piano",
+      "achievement": "Successfully completed the Foundation program",
+      "image": "/images/alumni/Saravanan.webp"
     },
     {
       "name": "Vamshika Sundar",
@@ -86,6 +92,32 @@
       "image": "/images/alumni/Sai.jpeg"
     }
   ],
+  "mediaItems": [
+    {
+    "type": "video",
+    "videoId": "5PjXbsadF1Y",
+    "title": "Live Performance",
+    "desc": "An electrifying recital showcasing our alumni’s artistry."
+  },
+  {
+    "type": "image",
+    "src": "/images/gallery1.jpg",
+    "title": "Masterclass Session",
+    "desc": "Snapshots from our exclusive masterclass programs."
+  }
+  ],
+  "videoItems": [
+    {
+      "videoId": "abcd1234",
+      "title": "Symphony Performance – Live"
+    },
+    {
+      "videoId": "abcd1234",
+      "title": "Symphony Performance – Live"
+    }
+  ],
+
+
   "masterTeacher": {
     "name": "Dr. Karl lutchmayer",
     "title": "Founder & Dean of Studies",
@@ -105,8 +137,8 @@
     ],
     "image": "/images/karl_1.jpg",
     "image2": "/images/karl_2.jpg",
-    "youtubeLink": "https://www.youtube.com/watch?v=QmZtitrmPys",
-    "videoCoverImage": "/images/Karl 1.jpg"
+    "youtubeLink": "https://www.youtube.com/watch?v=HGwn5K42I50",
+    "videoCoverImage": "/images/karl_3.webp"
 
   },
   "academyFeatures": [
@@ -160,7 +192,7 @@
       "instrument": "Educator and pianist",
       "credentials": "Bachelors in piano performance and Masters in piano performance from the Royal Conservatoire of Scotland",
       "specialization": "She studied under Fali Pavri and Norman Beedie. She has performed internationally, conducted masterclasses, and coached young pianists. Currently pursuing her PhD with the Lakshminarayana Global Centre of Excellence, she focuses on arranging and performing Western orchestral compositions by Dr. L. Subramaniam. Mitali has served as Assistant Professor with LGCE (in collaboration with Jain and Vishwakarma Universities) and has taught at the SaPa School of Music, contributing to curriculum development. Passionate about education, she continues to inspire and mentor aspiring musicians.",
-      "image": "/images/faculty/mitali.jpg"
+      "image": "/images/faculty/mitali1.jpg"
     },
     {
       "name": "Shantanu Patel",

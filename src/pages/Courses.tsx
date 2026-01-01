@@ -33,14 +33,42 @@ export default function Courses() {
     setExpandedProgram(expandedProgram === index ? null : index);
   };
 
+  type VideoItem = {
+  title: string;
+  thumbnail: string;
+  youtubeUrl: string;
+  };
+
+  const videos: VideoItem[] = [
+    {
+      title: "About courses",
+      thumbnail: "/images/karl_3.webp",
+      youtubeUrl: "https://www.youtube.com/watch?v=XXXX",
+    },
+    {
+      title: "Who can join?",
+      thumbnail: "/images/karl_3.webp",
+      youtubeUrl: "https://www.youtube.com/watch?v=YYYY",
+    },
+    {
+      title: "How to apply?",
+      thumbnail: "/images/karl_3.webp",
+      youtubeUrl: "https://www.youtube.com/watch?v=ZZZZ",
+    },
+  ];
+
+
   return (
     <div className="min-h-screen bg-[#fdfbe8]">
-      <section
-        className="relative bg-cover bg-center bg-no-repeat pt-32 pb-16"
-        style={{ backgroundImage: "url('/images/piano1.jpg')" }}
-      >
-      {/* <section className="bg-[#fdfbe8] pt-32 pb-20"> */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative pt-32 pb-16 overflow-hidden">
+        <img
+          src="/images/piano1.webp"
+          alt="Piano background"
+          className="absolute inset-0 w-full h-full object-cover"
+          loading="lazy"
+        />
+
+        <div className="relative z-10">
           <div className="text-center mb-12">
             <h1 className="text-5xl md:text-6xl font-bold text-yellow-500 mb-6">
               Our Programs
@@ -57,21 +85,11 @@ export default function Courses() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-20">
             {programs.map((program, index) => (
               <div
-                // key={index}
-                // className={`observe-animation opacity-0 bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 ${
-                //   index === 1 ? 'lg:scale-105 border-4 border-yellow-400' : ''
-                // }`}
-                // style={{ animationDelay: `${index * 150}ms` }}
+               
                 key={index}
                 className="observe-animation opacity-0 bg-white rounded-2xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 border-4 border-yellow-400"
                 style={{ animationDelay: `${index * 150}ms` }}
               >
-                {/* {index === 1 && (
-                  <div className="bg-yellow-400 text-charcoal-900 text-center py-2 font-bold text-sm">
-                    MOST POPULAR
-                  </div>
-                )} */}
-
                 <div className="p-8">
                   <h3 className="text-3xl font-bold text-charcoal-900 mb-2">
                     {program.name}
@@ -135,16 +153,6 @@ export default function Courses() {
                     )}
                   </div>
 
-                  {/* <Link
-                    to="/contact"
-                    className={`block w-full text-center py-3 px-6 rounded-lg font-semibold transition-all duration-300 ${
-                      index === 1
-                        ? 'bg-yellow-400 text-charcoal-900 hover:bg-yellow-500 hover:shadow-lg'
-                        : 'bg-charcoal-900 text-white hover:bg-charcoal-800 hover:shadow-lg'
-                    }`}
-                  >
-                    Apply Now
-                  </Link> */}
                   <Link
                     to="/contact"
                     className="block w-full text-center py-3 px-6 rounded-lg font-semibold transition-all duration-300 bg-charcoal-900 text-white hover:bg-charcoal-800 hover:shadow-lg"
@@ -156,78 +164,139 @@ export default function Courses() {
             ))}
           </div>
 
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-charcoal-900 mb-8 text-center">
-              Detailed Curriculum Breakdown
-            </h2>
+          <div className="relative max-w-4xl mx-auto">
 
-            <div className="space-y-6">
+            {/* Section Heading */}
+            <div className="text-center mb-14">
+              <h2 className="text-3xl md:text-4xl font-extrabold text-charcoal-900 tracking-tight">
+                Detailed Curriculum Breakdown
+              </h2>
+              <p className="mt-4 text-lg text-charcoal-700 max-w-2xl mx-auto">
+                A structured learning journey designed to build technique, confidence, and musical mastery.
+              </p>
+            </div>
+
+            {/* Curriculum Cards */}
+            <div className="space-y-10">
               {curriculamprograms.map((curriculam, index) => (
                 <div
                   key={index}
-                  className="observe-animation opacity-0 bg-gradient-to-br from-gray-50 to-white rounded-xl p-8 border-2 border-gray-200"
-                  style={{ animationDelay: `${index * 100}ms` }}
+                  className="observe-animation opacity-0 group relative bg-white rounded-2xl border border-gray-200 shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden"
+                  style={{ animationDelay: `${index * 120}ms` }}
                 >
-                  <h3 className="text-2xl font-bold text-charcoal-900 mb-4">
-                    {curriculam.name}
-                  </h3>
-                  <div className="bg-white rounded-lg p-6 shadow-sm">
-                    <ul className="text-charcoal-700 leading-relaxed list-disc pl-6">
-                      {curriculam.points.map((point, i) => (
-                        <li key={i}>{point}</li>
-                      ))}
-                    </ul>
+                  {/* Left accent bar */}
+                  <div className="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-yellow-400 to-amber-500" />
+
+                  <div className="p-8 md:p-10">
+                    {/* Header Row */}
+                    <div className="flex items-start gap-6 mb-6">
+                      {/* Step Number */}
+                      <div className="flex-shrink-0 w-12 h-12 rounded-full bg-yellow-100 text-yellow-700 font-bold flex items-center justify-center text-lg">
+                        {index + 1}
+                      </div>
+
+                      <div>
+                        <h3 className="text-2xl font-bold text-charcoal-900 mb-2">
+                          {curriculam.name}
+                        </h3>
+                        <div className="h-1 w-16 bg-yellow-400 rounded-full" />
+                      </div>
+                    </div>
+
+                    {/* Content */}
+                    <div className="bg-gray-50 rounded-xl p-6 md:p-8">
+                      <ul className="space-y-3">
+                        {curriculam.points.map((point, i) => (
+                          <li
+                            key={i}
+                            className="flex items-start gap-3 text-charcoal-700 leading-relaxed"
+                          >
+                            {/* Custom bullet */}
+                            <span className="mt-2 w-2 h-2 rounded-full bg-yellow-500 flex-shrink-0" />
+                            <span>{point}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   </div>
+
+                  {/* Bottom hover glow */}
+                  <div className="absolute inset-x-0 bottom-0 h-1 bg-gradient-to-r from-yellow-400 via-amber-400 to-yellow-500 scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
                 </div>
               ))}
             </div>
+          </div>
 
+
+        </div>
+      </section>
+
+      <section className="py-16 bg-[#fdfbe8]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          {/* Section Heading */}
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-extrabold text-charcoal-900">
+              Course Overview
+            </h2>
+            {/* <p className="mt-4 text-lg text-charcoal-700 max-w-2xl mx-auto">
+              Real moments from our classrooms, performances, and training sessions.
+            </p> */}
+          </div>
+
+          {/* Video Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+            {videos.map((video, index) => (
+              <a
+                key={index}
+                href={video.youtubeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group"
+              >
+                {/* Reel-style Card */}
+                <div className="relative overflow-hidden rounded-2xl bg-black shadow-xl transition-all duration-500 group-hover:-translate-y-2 group-hover:shadow-2xl">
+
+                  {/* 9:16 Aspect Ratio */}
+                  {/* <div className="relative aspect-[9/16]"> */}
+                  <div className="relative h-[420px]">
+                    <img
+                      src={video.thumbnail}
+                      alt={video.title}
+                      loading="lazy"
+                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+
+                    {/* Dark overlay */}
+                    <div className="absolute inset-0 bg-black/30 group-hover:bg-black/40 transition duration-500" />
+
+                    {/* Play Button */}
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <div className="w-16 h-16 rounded-full bg-white/90 flex items-center justify-center shadow-lg transition-transform duration-500 group-hover:scale-110">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 24 24"
+                          fill="currentColor"
+                          className="w-7 h-7 text-charcoal-900 ml-1"
+                        >
+                          <path d="M8 5v14l11-7z" />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Title */}
+                <h3 className="mt-5 text-lg font-semibold text-charcoal-900 text-center leading-snug group-hover:text-yellow-600 transition">
+                  {video.title}
+                </h3>
+              </a>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* <section className="py-20 bg-[#fdfbe8]">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
-            <h2 className="text-3xl font-bold text-charcoal-900 mb-6 text-center">
-              Investment in Your Musical Future
-            </h2>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-              <div className="bg-yellow-50 rounded-lg p-6 border-2 border-yellow-400">
-                <h3 className="font-bold text-charcoal-900 mb-2">Flexible Payment</h3>
-                <p className="text-sm text-charcoal-700">
-                  Monthly installments or annual payment with discount
-                </p>
-              </div>
-              <div className="bg-yellow-50 rounded-lg p-6 border-2 border-yellow-400">
-                <h3 className="font-bold text-charcoal-900 mb-2">Scholarships Available</h3>
-                <p className="text-sm text-charcoal-700">
-                  Merit-based and need-based financial aid programs
-                </p>
-              </div>
-              <div className="bg-yellow-50 rounded-lg p-6 border-2 border-yellow-400">
-                <h3 className="font-bold text-charcoal-900 mb-2">What's Included</h3>
-                <p className="text-sm text-charcoal-700">
-                  All lessons, materials, studio time, and performance opportunities
-                </p>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <p className="text-charcoal-700 mb-6">
-                Ready to start your journey? Schedule a consultation to discuss which program is right for you.
-              </p>
-              <Link
-                to="/contact"
-                className="inline-block bg-yellow-400 text-charcoal-900 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-yellow-500 transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
-              >
-                Schedule Consultation
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section> */}
 
       <section className="py-20 bg-[#fdfbe8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

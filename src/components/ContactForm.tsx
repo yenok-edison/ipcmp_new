@@ -1,5 +1,6 @@
 import { useState, FormEvent } from 'react';
 import { Send, Loader2, CheckCircle, AlertCircle } from 'lucide-react';
+import emailjs from "emailjs-com";
 
 interface FormData {
   fullName: string;
@@ -133,9 +134,13 @@ export default function ContactForm() {
       setTimeout(() => {
         setSubmitStatus('idle');
       }, 5000);
-    } catch (error) {
-      console.error('Form submission error:', error);
-      setSubmitStatus('error');
+    } 
+     catch (error) {
+      console.error("Email error:", error);
+      setSubmitStatus("error");
+    // } catch (error) {
+    //   console.error('Form submission error:', error);
+    //   setSubmitStatus('error');
 
       setTimeout(() => {
         setSubmitStatus('idle');
