@@ -71,6 +71,7 @@ export default function Home() {
     { src: "/images/gallery/gallery-2.webp", alt: "gallery-2" },
     { src: "/images/gallery/gallery-3.webp", alt: "gallery-3" },
     { src: "/images/gallery/gallery-4.webp", alt: "gallery-4" },
+    { src: "/images/gallery/gallery-5.jpg", alt: "gallery-5" },
     ];
     
     const prevRef = useRef<HTMLButtonElement | null>(null);

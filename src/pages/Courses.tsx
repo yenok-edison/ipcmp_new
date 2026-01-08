@@ -42,18 +42,18 @@ export default function Courses() {
   const videos: VideoItem[] = [
     {
       title: "About courses",
-      thumbnail: "/images/karl_3.webp",
-      youtubeUrl: "https://www.youtube.com/watch?v=XXXX",
+      thumbnail: "/images/1.png",
+      youtubeUrl: "https://www.youtube.com/watch?v=DV-AJIvalyA",
     },
     {
       title: "Who can join?",
-      thumbnail: "/images/karl_3.webp",
-      youtubeUrl: "https://www.youtube.com/watch?v=YYYY",
+      thumbnail: "/images/2.png",
+      youtubeUrl: "https://www.youtube.com/watch?v=DV-AJIvalyA",
     },
     {
       title: "How to apply?",
-      thumbnail: "/images/karl_3.webp",
-      youtubeUrl: "https://www.youtube.com/watch?v=ZZZZ",
+      thumbnail: "/images/3.png",
+      youtubeUrl: "https://www.youtube.com/watch?v=DV-AJIvalyA",
     },
   ];
 

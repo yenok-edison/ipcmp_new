@@ -114,7 +114,7 @@ export default function Footer() {
                   to="/courses"
                   className="text-gray-400 hover:text-yellow-400 transition-colors duration-300 text-sm"
                 >
-                  Intermediate Program
+                  Standard Program
                 </Link>
               </li>
               <li>
